@@ -1,5 +1,5 @@
 {
- "heartbeat": "2026-12-08T08:51:49Z",
+ "heartbeat": "2026-12-08T20:59:10Z",
  "portfolio": [
   {
    "id": "india_long_term",
@@ -69,40 +69,40 @@
   }
  ],
  "exits": [],
- "usd_inr": 92.55,
+ "usd_inr": 92.53,
  "interval_min": 30,
  "health": {
   "india_equity": {
    "label": "India equity + ETFs",
    "stage": 1,
-   "last_run": "2026-12-08T08:51:47Z",
+   "last_run": "2026-12-08T20:59:07Z",
    "status": "running",
    "ok": 7,
    "failed": [],
-   "last_ok": "2026-12-08T08:51:48Z"
+   "last_ok": "2026-12-08T20:59:09Z"
   },
   "crypto": {
    "label": "Crypto",
    "stage": 2,
-   "last_run": "2026-12-08T08:51:48Z",
+   "last_run": "2026-12-08T20:59:09Z",
    "status": "running",
    "ok": 2,
    "failed": [],
-   "last_ok": "2026-12-08T08:51:48Z"
+   "last_ok": "2026-12-08T20:59:09Z"
   },
   "global_commodities": {
    "label": "Commodities + global indices",
    "stage": 3,
-   "last_run": "2026-12-08T08:51:48Z",
+   "last_run": "2026-12-08T20:59:09Z",
    "status": "running",
    "ok": 4,
    "failed": [],
-   "last_ok": "2026-12-08T08:51:49Z"
+   "last_ok": "2026-12-08T20:59:10Z"
   },
   "options_intraday": {
    "label": "Options / intraday",
    "stage": 4,
-   "last_run": "2026-12-08T08:51:49Z",
+   "last_run": "2026-12-08T20:59:10Z",
    "status": "not_connected",
    "ok": 0,
    "failed": []
@@ -112,106 +112,106 @@
   {
    "symbol": "ITC.NS",
    "universe": "india_equity",
-   "price": 303.65,
-   "rsi": 61.6,
+   "price": 304.5,
+   "rsi": 62.7,
    "trend_up": true,
-   "asof": "2026-12-08"
+   "asof": "2026-12-07"
   },
   {
    "symbol": "TMPV.NS",
    "universe": "india_equity",
-   "price": 261.55,
-   "rsi": 44.1,
+   "price": 260.65,
+   "rsi": 43.3,
    "trend_up": false,
-   "asof": "2026-12-08"
+   "asof": "2026-12-07"
   },
   {
    "symbol": "RELIANCE.NS",
    "universe": "india_equity",
-   "price": 1327.7,
-   "rsi": 50.0,
+   "price": 1339.0,
+   "rsi": 53.3,
    "trend_up": true,
-   "asof": "2026-12-08"
+   "asof": "2026-12-07"
   },
   {
    "symbol": "HDFCBANK.NS",
    "universe": "india_equity",
-   "price": 872.05,
-   "rsi": 70.0,
+   "price": 869.0,
+   "rsi": 69.3,
    "trend_up": true,
-   "asof": "2026-12-08"
+   "asof": "2026-12-07"
   },
   {
    "symbol": "INFY.NS",
    "universe": "india_equity",
-   "price": 1246.5,
-   "rsi": 67.3,
+   "price": 1221.9,
+   "rsi": 64.4,
    "trend_up": true,
-   "asof": "2026-12-08"
+   "asof": "2026-12-07"
   },
   {
    "symbol": "NIFTYBEES.NS",
    "universe": "india_equity",
-   "price": 296.6,
-   "rsi": 67.4,
+   "price": 295.1,
+   "rsi": 65.8,
    "trend_up": true,
-   "asof": "2026-12-08"
+   "asof": "2026-12-07"
   },
   {
    "symbol": "GOLDBEES.NS",
    "universe": "india_equity",
-   "price": 105.62,
-   "rsi": 43.4,
+   "price": 106.1,
+   "rsi": 44.7,
    "trend_up": false,
-   "asof": "2026-12-08"
+   "asof": "2026-12-07"
   },
   {
    "symbol": "BTC-USD",
    "universe": "crypto",
-   "price": 47862.49,
-   "rsi": 27.1,
+   "price": 47434.45,
+   "rsi": 25.8,
    "trend_up": false,
    "asof": "2026-12-08"
   },
   {
    "symbol": "ETH-USD",
    "universe": "crypto",
-   "price": 1446.38,
-   "rsi": 29.5,
+   "price": 1432.1,
+   "rsi": 28.5,
    "trend_up": false,
    "asof": "2026-12-08"
   },
   {
    "symbol": "GC=F",
    "universe": "global_commodities",
-   "price": 3806.3,
-   "rsi": 49.3,
+   "price": 3789.4,
+   "rsi": 48.2,
    "trend_up": false,
    "asof": "2026-12-08"
   },
   {
    "symbol": "CL=F",
    "universe": "global_commodities",
-   "price": 81.8,
-   "rsi": 39.6,
+   "price": 82.27,
+   "rsi": 40.8,
    "trend_up": false,
    "asof": "2026-12-08"
   },
   {
    "symbol": "^GSPC",
    "universe": "global_commodities",
-   "price": 7222.54,
-   "rsi": 41.7,
+   "price": 7261.3,
+   "rsi": 43.8,
    "trend_up": false,
-   "asof": "2026-12-07"
+   "asof": "2026-12-08"
   },
   {
    "symbol": "^NSEI",
    "universe": "global_commodities",
-   "price": 25948.45,
-   "rsi": 65.1,
+   "price": 25921.2,
+   "rsi": 64.8,
    "trend_up": true,
-   "asof": "2026-12-08"
+   "asof": "2026-12-07"
   }
  ],
  "signals": [

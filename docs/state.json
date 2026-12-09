@@ -1,5 +1,5 @@
 {
- "heartbeat": "2026-12-09T05:19:49Z",
+ "heartbeat": "2026-12-09T19:11:38Z",
  "portfolio": [
   {
    "id": "india_long_term",
@@ -69,40 +69,40 @@
   }
  ],
  "exits": [],
- "usd_inr": 92.46,
+ "usd_inr": 92.43,
  "interval_min": 30,
  "health": {
   "india_equity": {
    "label": "India equity + ETFs",
    "stage": 1,
-   "last_run": "2026-12-09T05:19:46Z",
+   "last_run": "2026-12-09T19:11:34Z",
    "status": "running",
    "ok": 7,
    "failed": [],
-   "last_ok": "2026-12-09T05:19:48Z"
+   "last_ok": "2026-12-09T19:11:36Z"
   },
   "crypto": {
    "label": "Crypto",
    "stage": 2,
-   "last_run": "2026-12-09T05:19:48Z",
+   "last_run": "2026-12-09T19:11:36Z",
    "status": "running",
    "ok": 2,
    "failed": [],
-   "last_ok": "2026-12-09T05:19:48Z"
+   "last_ok": "2026-12-09T19:11:37Z"
   },
   "global_commodities": {
    "label": "Commodities + global indices",
    "stage": 3,
-   "last_run": "2026-12-09T05:19:48Z",
+   "last_run": "2026-12-09T19:11:37Z",
    "status": "running",
    "ok": 4,
    "failed": [],
-   "last_ok": "2026-12-09T05:19:49Z"
+   "last_ok": "2026-12-09T19:11:38Z"
   },
   "options_intraday": {
    "label": "Options / intraday",
    "stage": 4,
-   "last_run": "2026-12-09T05:19:49Z",
+   "last_run": "2026-12-09T19:11:38Z",
    "status": "not_connected",
    "ok": 0,
    "failed": []
@@ -112,106 +112,106 @@
   {
    "symbol": "ITC.NS",
    "universe": "india_equity",
-   "price": 301.05,
-   "rsi": 58.3,
+   "price": 301.8,
+   "rsi": 59.3,
    "trend_up": true,
-   "asof": "2026-12-09"
+   "asof": "2026-12-08"
   },
   {
    "symbol": "TMPV.NS",
    "universe": "india_equity",
-   "price": 260.9,
-   "rsi": 43.7,
+   "price": 262.15,
+   "rsi": 44.6,
    "trend_up": false,
-   "asof": "2026-12-09"
+   "asof": "2026-12-08"
   },
   {
    "symbol": "RELIANCE.NS",
    "universe": "india_equity",
-   "price": 1313.0,
-   "rsi": 45.9,
-   "trend_up": false,
-   "asof": "2026-12-09"
+   "price": 1327.1,
+   "rsi": 49.8,
+   "trend_up": true,
+   "asof": "2026-12-08"
   },
   {
    "symbol": "HDFCBANK.NS",
    "universe": "india_equity",
-   "price": 862.05,
-   "rsi": 65.4,
+   "price": 870.9,
+   "rsi": 69.7,
    "trend_up": true,
-   "asof": "2026-12-09"
+   "asof": "2026-12-08"
   },
   {
    "symbol": "INFY.NS",
    "universe": "india_equity",
-   "price": 1243.2,
-   "rsi": 67.1,
+   "price": 1228.9,
+   "rsi": 65.3,
    "trend_up": true,
-   "asof": "2026-12-09"
+   "asof": "2026-12-08"
   },
   {
    "symbol": "NIFTYBEES.NS",
    "universe": "india_equity",
-   "price": 295.62,
-   "rsi": 66.4,
+   "price": 296.29,
+   "rsi": 67.2,
    "trend_up": true,
-   "asof": "2026-12-09"
+   "asof": "2026-12-08"
   },
   {
    "symbol": "GOLDBEES.NS",
    "universe": "india_equity",
-   "price": 105.32,
-   "rsi": 43.0,
+   "price": 105.64,
+   "rsi": 43.7,
    "trend_up": false,
-   "asof": "2026-12-09"
+   "asof": "2026-12-08"
   },
   {
    "symbol": "BTC-USD",
    "universe": "crypto",
-   "price": 47484.04,
-   "rsi": 25.9,
+   "price": 49733.91,
+   "rsi": 32.9,
    "trend_up": false,
    "asof": "2026-12-09"
   },
   {
    "symbol": "ETH-USD",
    "universe": "crypto",
-   "price": 1417.82,
-   "rsi": 27.9,
+   "price": 1481.6,
+   "rsi": 34.2,
    "trend_up": false,
    "asof": "2026-12-09"
   },
   {
    "symbol": "GC=F",
    "universe": "global_commodities",
-   "price": 3797.5,
-   "rsi": 48.7,
+   "price": 3775.2,
+   "rsi": 47.2,
    "trend_up": false,
    "asof": "2026-12-09"
   },
   {
    "symbol": "CL=F",
    "universe": "global_commodities",
-   "price": 82.45,
-   "rsi": 41.2,
+   "price": 82.3,
+   "rsi": 40.8,
    "trend_up": false,
    "asof": "2026-12-09"
   },
   {
    "symbol": "^GSPC",
    "universe": "global_commodities",
-   "price": 7257.08,
-   "rsi": 43.6,
+   "price": 7201.09,
+   "rsi": 41.3,
    "trend_up": false,
-   "asof": "2026-12-08"
+   "asof": "2026-12-09"
   },
   {
    "symbol": "^NSEI",
    "universe": "global_commodities",
-   "price": 25892.15,
-   "rsi": 63.9,
+   "price": 25935.35,
+   "rsi": 64.9,
    "trend_up": true,
-   "asof": "2026-12-09"
+   "asof": "2026-12-08"
   }
  ],
  "signals": [

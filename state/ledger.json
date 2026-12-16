@@ -713,6 +713,27 @@
    "size_inr": 34584,
    "decision_id": "D-261116-034",
    "ts": "2026-11-16T16:34:10Z"
+  },
+  {
+   "symbol": "INFY.NS",
+   "entry": 1127.8,
+   "stop": 1056.85,
+   "target": 1234.22,
+   "predicted_return_pct": 9.44,
+   "risk_pct": 6.29,
+   "rsi": 43.8,
+   "backtest": {
+    "trades": 35,
+    "win_rate_pct": 42.9,
+    "avg_return_pct": -0.13,
+    "worst_pct": -3.12
+   },
+   "bucket": "india_long_term",
+   "bucket_label": "India Long-Term Equity",
+   "suggested_qty": 14,
+   "size_inr": 15789,
+   "decision_id": "D-261216-035",
+   "ts": "2026-12-16T18:29:47Z"
   }
  ],
  "positions": [],
@@ -721,9 +742,10 @@
   "CL=F": "2026-11-16T00:07:58Z",
   "ETH-USD": "2026-11-06T21:40:01Z",
   "BTC-USD": "2026-11-12T01:13:55Z",
-  "^GSPC": "2026-11-16T16:34:10Z"
+  "^GSPC": "2026-11-16T16:34:10Z",
+  "INFY.NS": "2026-12-16T18:29:47Z"
  },
  "tg_offset": 976962623,
  "exits": [],
- "seq": 34
+ "seq": 35
 }

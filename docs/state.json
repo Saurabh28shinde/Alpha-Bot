@@ -1,5 +1,5 @@
 {
- "heartbeat": "2026-12-22T19:30:25Z",
+ "heartbeat": "2026-12-22T23:55:47Z",
  "portfolio": [
   {
    "id": "india_long_term",
@@ -75,34 +75,34 @@
   "india_equity": {
    "label": "India equity + ETFs",
    "stage": 1,
-   "last_run": "2026-12-22T19:30:21Z",
+   "last_run": "2026-12-22T23:55:43Z",
    "status": "running",
    "ok": 7,
    "failed": [],
-   "last_ok": "2026-12-22T19:30:23Z"
+   "last_ok": "2026-12-22T23:55:46Z"
   },
   "crypto": {
    "label": "Crypto",
    "stage": 2,
-   "last_run": "2026-12-22T19:30:23Z",
+   "last_run": "2026-12-22T23:55:46Z",
    "status": "running",
    "ok": 2,
    "failed": [],
-   "last_ok": "2026-12-22T19:30:24Z"
+   "last_ok": "2026-12-22T23:55:46Z"
   },
   "global_commodities": {
    "label": "Commodities + global indices",
    "stage": 3,
-   "last_run": "2026-12-22T19:30:24Z",
+   "last_run": "2026-12-22T23:55:46Z",
    "status": "running",
    "ok": 4,
    "failed": [],
-   "last_ok": "2026-12-22T19:30:25Z"
+   "last_ok": "2026-12-22T23:55:47Z"
   },
   "options_intraday": {
    "label": "Options / intraday",
    "stage": 4,
-   "last_run": "2026-12-22T19:30:25Z",
+   "last_run": "2026-12-22T23:55:47Z",
    "status": "not_connected",
    "ok": 0,
    "failed": []
@@ -168,40 +168,40 @@
   {
    "symbol": "BTC-USD",
    "universe": "crypto",
-   "price": 45227.85,
-   "rsi": 34.8,
+   "price": 48068.61,
+   "rsi": 43.6,
    "trend_up": false,
    "asof": "2026-12-22"
   },
   {
    "symbol": "ETH-USD",
    "universe": "crypto",
-   "price": 1473.22,
-   "rsi": 43.4,
+   "price": 1549.56,
+   "rsi": 49.9,
    "trend_up": false,
    "asof": "2026-12-22"
   },
   {
    "symbol": "GC=F",
    "universe": "global_commodities",
-   "price": 3608.4,
-   "rsi": 39.4,
+   "price": 3616.9,
+   "rsi": 39.9,
    "trend_up": false,
    "asof": "2026-12-22"
   },
   {
    "symbol": "CL=F",
    "universe": "global_commodities",
-   "price": 84.1,
-   "rsi": 51.8,
+   "price": 84.35,
+   "rsi": 52.3,
    "trend_up": false,
    "asof": "2026-12-22"
   },
   {
    "symbol": "^GSPC",
    "universe": "global_commodities",
-   "price": 7303.46,
-   "rsi": 51.8,
+   "price": 7318.07,
+   "rsi": 52.4,
    "trend_up": false,
    "asof": "2026-12-22"
   },

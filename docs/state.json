@@ -1,5 +1,5 @@
 {
- "heartbeat": "2026-12-25T02:40:31Z",
+ "heartbeat": "2026-12-25T09:39:01Z",
  "portfolio": [
   {
    "id": "india_long_term",
@@ -69,40 +69,40 @@
   }
  ],
  "exits": [],
- "usd_inr": 92.83,
+ "usd_inr": 92.93,
  "interval_min": 30,
  "health": {
   "india_equity": {
    "label": "India equity + ETFs",
    "stage": 1,
-   "last_run": "2026-12-25T02:40:29Z",
+   "last_run": "2026-12-25T09:38:57Z",
    "status": "running",
    "ok": 7,
    "failed": [],
-   "last_ok": "2026-12-25T02:40:30Z"
+   "last_ok": "2026-12-25T09:39:00Z"
   },
   "crypto": {
    "label": "Crypto",
    "stage": 2,
-   "last_run": "2026-12-25T02:40:30Z",
+   "last_run": "2026-12-25T09:39:00Z",
    "status": "running",
    "ok": 2,
    "failed": [],
-   "last_ok": "2026-12-25T02:40:30Z"
+   "last_ok": "2026-12-25T09:39:00Z"
   },
   "global_commodities": {
    "label": "Commodities + global indices",
    "stage": 3,
-   "last_run": "2026-12-25T02:40:30Z",
+   "last_run": "2026-12-25T09:39:00Z",
    "status": "running",
    "ok": 4,
    "failed": [],
-   "last_ok": "2026-12-25T02:40:31Z"
+   "last_ok": "2026-12-25T09:39:01Z"
   },
   "options_intraday": {
    "label": "Options / intraday",
    "stage": 4,
-   "last_run": "2026-12-25T02:40:31Z",
+   "last_run": "2026-12-25T09:39:01Z",
    "status": "not_connected",
    "ok": 0,
    "failed": []
@@ -152,32 +152,32 @@
   {
    "symbol": "NIFTYBEES.NS",
    "universe": "india_equity",
-   "price": 290.38,
-   "rsi": 51.1,
+   "price": 288.53,
+   "rsi": 47.2,
    "trend_up": true,
-   "asof": "2026-12-23"
+   "asof": "2026-12-24"
   },
   {
    "symbol": "GOLDBEES.NS",
    "universe": "india_equity",
-   "price": 101.66,
-   "rsi": 36.4,
+   "price": 102.81,
+   "rsi": 41.0,
    "trend_up": false,
-   "asof": "2026-12-23"
+   "asof": "2026-12-24"
   },
   {
    "symbol": "BTC-USD",
    "universe": "crypto",
-   "price": 49512.12,
-   "rsi": 48.2,
+   "price": 50129.39,
+   "rsi": 49.8,
    "trend_up": false,
    "asof": "2026-12-25"
   },
   {
    "symbol": "ETH-USD",
    "universe": "crypto",
-   "price": 1567.38,
-   "rsi": 51.5,
+   "price": 1594.02,
+   "rsi": 53.8,
    "trend_up": false,
    "asof": "2026-12-25"
   },

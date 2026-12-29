@@ -734,6 +734,27 @@
    "size_inr": 15789,
    "decision_id": "D-261216-035",
    "ts": "2026-12-16T18:29:47Z"
+  },
+  {
+   "symbol": "NIFTYBEES.NS",
+   "entry": 287.68,
+   "stop": 280.3,
+   "target": 298.74,
+   "predicted_return_pct": 3.85,
+   "risk_pct": 2.56,
+   "rsi": 45.0,
+   "backtest": {
+    "trades": 48,
+    "win_rate_pct": 25.0,
+    "avg_return_pct": -0.62,
+    "worst_pct": -3.87
+   },
+   "bucket": "india_long_term",
+   "bucket_label": "India Long-Term Equity",
+   "suggested_qty": 135,
+   "size_inr": 38837,
+   "decision_id": "D-261229-036",
+   "ts": "2026-12-29T08:40:00Z"
   }
  ],
  "positions": [],
@@ -743,9 +764,10 @@
   "ETH-USD": "2026-11-06T21:40:01Z",
   "BTC-USD": "2026-11-12T01:13:55Z",
   "^GSPC": "2026-11-16T16:34:10Z",
-  "INFY.NS": "2026-12-16T18:29:47Z"
+  "INFY.NS": "2026-12-16T18:29:47Z",
+  "NIFTYBEES.NS": "2026-12-29T08:40:00Z"
  },
  "tg_offset": 976962623,
  "exits": [],
- "seq": 35
+ "seq": 36
 }

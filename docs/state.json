@@ -1,5 +1,5 @@
 {
- "heartbeat": "2026-12-30T03:07:19Z",
+ "heartbeat": "2026-12-30T10:59:21Z",
  "portfolio": [
   {
    "id": "india_long_term",
@@ -69,40 +69,40 @@
   }
  ],
  "exits": [],
- "usd_inr": 93.57,
+ "usd_inr": 93.68,
  "interval_min": 30,
  "health": {
   "india_equity": {
    "label": "India equity + ETFs",
    "stage": 1,
-   "last_run": "2026-12-30T03:07:15Z",
+   "last_run": "2026-12-30T10:59:16Z",
    "status": "running",
    "ok": 7,
    "failed": [],
-   "last_ok": "2026-12-30T03:07:17Z"
+   "last_ok": "2026-12-30T10:59:20Z"
   },
   "crypto": {
    "label": "Crypto",
    "stage": 2,
-   "last_run": "2026-12-30T03:07:17Z",
+   "last_run": "2026-12-30T10:59:20Z",
    "status": "running",
    "ok": 2,
    "failed": [],
-   "last_ok": "2026-12-30T03:07:18Z"
+   "last_ok": "2026-12-30T10:59:20Z"
   },
   "global_commodities": {
    "label": "Commodities + global indices",
    "stage": 3,
-   "last_run": "2026-12-30T03:07:18Z",
+   "last_run": "2026-12-30T10:59:20Z",
    "status": "running",
    "ok": 4,
    "failed": [],
-   "last_ok": "2026-12-30T03:07:19Z"
+   "last_ok": "2026-12-30T10:59:21Z"
   },
   "options_intraday": {
    "label": "Options / intraday",
    "stage": 4,
-   "last_run": "2026-12-30T03:07:19Z",
+   "last_run": "2026-12-30T10:59:21Z",
    "status": "not_connected",
    "ok": 0,
    "failed": []
@@ -112,90 +112,90 @@
   {
    "symbol": "ITC.NS",
    "universe": "india_equity",
-   "price": 298.05,
-   "rsi": 50.0,
+   "price": 293.1,
+   "rsi": 44.2,
    "trend_up": true,
-   "asof": "2026-12-29"
+   "asof": "2026-12-30"
   },
   {
    "symbol": "TMPV.NS",
    "universe": "india_equity",
-   "price": 247.3,
-   "rsi": 36.7,
+   "price": 249.45,
+   "rsi": 39.6,
    "trend_up": false,
-   "asof": "2026-12-29"
+   "asof": "2026-12-30"
   },
   {
    "symbol": "RELIANCE.NS",
    "universe": "india_equity",
-   "price": 1221.0,
-   "rsi": 28.7,
+   "price": 1220.7,
+   "rsi": 28.6,
    "trend_up": false,
-   "asof": "2026-12-29"
+   "asof": "2026-12-30"
   },
   {
    "symbol": "HDFCBANK.NS",
    "universe": "india_equity",
-   "price": 850.75,
-   "rsi": 51.0,
+   "price": 831.8,
+   "rsi": 41.8,
    "trend_up": true,
-   "asof": "2026-12-29"
+   "asof": "2026-12-30"
   },
   {
    "symbol": "INFY.NS",
    "universe": "india_equity",
-   "price": 1088.5,
-   "rsi": 40.1,
+   "price": 1088.0,
+   "rsi": 40.0,
    "trend_up": false,
-   "asof": "2026-12-29"
+   "asof": "2026-12-30"
   },
   {
    "symbol": "NIFTYBEES.NS",
    "universe": "india_equity",
-   "price": 288.94,
-   "rsi": 47.8,
+   "price": 285.99,
+   "rsi": 41.5,
    "trend_up": true,
-   "asof": "2026-12-28"
+   "asof": "2026-12-30"
   },
   {
    "symbol": "GOLDBEES.NS",
    "universe": "india_equity",
-   "price": 102.11,
-   "rsi": 39.3,
+   "price": 101.05,
+   "rsi": 36.9,
    "trend_up": false,
-   "asof": "2026-12-28"
+   "asof": "2026-12-30"
   },
   {
    "symbol": "BTC-USD",
    "universe": "crypto",
-   "price": 48171.06,
-   "rsi": 44.6,
+   "price": 48768.29,
+   "rsi": 46.7,
    "trend_up": false,
    "asof": "2026-12-30"
   },
   {
    "symbol": "ETH-USD",
    "universe": "crypto",
-   "price": 1544.12,
-   "rsi": 48.7,
+   "price": 1577.92,
+   "rsi": 52.3,
    "trend_up": false,
    "asof": "2026-12-30"
   },
   {
    "symbol": "GC=F",
    "universe": "global_commodities",
-   "price": 3564.0,
-   "rsi": 37.6,
+   "price": 3558.2,
+   "rsi": 37.3,
    "trend_up": false,
-   "asof": "2026-12-29"
+   "asof": "2026-12-30"
   },
   {
    "symbol": "CL=F",
    "universe": "global_commodities",
-   "price": 78.65,
-   "rsi": 40.7,
+   "price": 77.28,
+   "rsi": 38.2,
    "trend_up": false,
-   "asof": "2026-12-29"
+   "asof": "2026-12-30"
   },
   {
    "symbol": "^GSPC",
@@ -208,55 +208,13 @@
   {
    "symbol": "^NSEI",
    "universe": "global_commodities",
-   "price": 25274.85,
-   "rsi": 46.2,
+   "price": 25078.65,
+   "rsi": 41.9,
    "trend_up": true,
-   "asof": "2026-12-29"
+   "asof": "2026-12-30"
   }
  ],
  "signals": [
-  {
-   "symbol": "ETH-USD",
-   "entry": 2455.86,
-   "stop": 2271.61,
-   "target": 2732.24,
-   "predicted_return_pct": 11.25,
-   "risk_pct": 7.5,
-   "rsi": 41.6,
-   "backtest": {
-    "trades": 82,
-    "win_rate_pct": 54.9,
-    "avg_return_pct": -0.08,
-    "worst_pct": -11.1
-   },
-   "bucket": "crypto",
-   "bucket_label": "Crypto / Experimental",
-   "suggested_qty": 0.0572,
-   "size_inr": 13338,
-   "decision_id": "D-261016-007",
-   "ts": "2026-10-16T14:00:02Z"
-  },
-  {
-   "symbol": "^GSPC",
-   "entry": 7656.54,
-   "stop": 7519.3,
-   "target": 7862.4,
-   "predicted_return_pct": 2.69,
-   "risk_pct": 1.79,
-   "rsi": 43.9,
-   "backtest": {
-    "trades": 56,
-    "win_rate_pct": 51.8,
-    "avg_return_pct": 0.07,
-    "worst_pct": -2.48
-   },
-   "bucket": "us_global",
-   "bucket_label": "US / Global",
-   "suggested_qty": 0.055,
-   "size_inr": 39984,
-   "decision_id": "D-261016-008",
-   "ts": "2026-10-16T17:17:36Z"
-  },
   {
    "symbol": "BTC-USD",
    "entry": 81015.67,
@@ -844,6 +802,48 @@
    "size_inr": 38837,
    "decision_id": "D-261229-036",
    "ts": "2026-12-29T08:40:00Z"
+  },
+  {
+   "symbol": "ITC.NS",
+   "entry": 293.1,
+   "stop": 280.82,
+   "target": 311.52,
+   "predicted_return_pct": 6.28,
+   "risk_pct": 4.19,
+   "rsi": 44.2,
+   "backtest": {
+    "trades": 26,
+    "win_rate_pct": 38.5,
+    "avg_return_pct": -0.37,
+    "worst_pct": -3.02
+   },
+   "bucket": "india_long_term",
+   "bucket_label": "India Long-Term Equity",
+   "suggested_qty": 81,
+   "size_inr": 23741,
+   "decision_id": "D-261230-037",
+   "ts": "2026-12-30T10:59:16Z"
+  },
+  {
+   "symbol": "HDFCBANK.NS",
+   "entry": 831.8,
+   "stop": 798.52,
+   "target": 881.71,
+   "predicted_return_pct": 6.0,
+   "risk_pct": 4.0,
+   "rsi": 41.8,
+   "backtest": {
+    "trades": 32,
+    "win_rate_pct": 37.5,
+    "avg_return_pct": -0.1,
+    "worst_pct": -2.08
+   },
+   "bucket": "india_long_term",
+   "bucket_label": "India Long-Term Equity",
+   "suggested_qty": 30,
+   "size_inr": 24954,
+   "decision_id": "D-261230-038",
+   "ts": "2026-12-30T10:59:18Z"
   }
  ],
  "positions": [],

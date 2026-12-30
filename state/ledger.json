@@ -755,6 +755,48 @@
    "size_inr": 38837,
    "decision_id": "D-261229-036",
    "ts": "2026-12-29T08:40:00Z"
+  },
+  {
+   "symbol": "ITC.NS",
+   "entry": 293.1,
+   "stop": 280.82,
+   "target": 311.52,
+   "predicted_return_pct": 6.28,
+   "risk_pct": 4.19,
+   "rsi": 44.2,
+   "backtest": {
+    "trades": 26,
+    "win_rate_pct": 38.5,
+    "avg_return_pct": -0.37,
+    "worst_pct": -3.02
+   },
+   "bucket": "india_long_term",
+   "bucket_label": "India Long-Term Equity",
+   "suggested_qty": 81,
+   "size_inr": 23741,
+   "decision_id": "D-261230-037",
+   "ts": "2026-12-30T10:59:16Z"
+  },
+  {
+   "symbol": "HDFCBANK.NS",
+   "entry": 831.8,
+   "stop": 798.52,
+   "target": 881.71,
+   "predicted_return_pct": 6.0,
+   "risk_pct": 4.0,
+   "rsi": 41.8,
+   "backtest": {
+    "trades": 32,
+    "win_rate_pct": 37.5,
+    "avg_return_pct": -0.1,
+    "worst_pct": -2.08
+   },
+   "bucket": "india_long_term",
+   "bucket_label": "India Long-Term Equity",
+   "suggested_qty": 30,
+   "size_inr": 24954,
+   "decision_id": "D-261230-038",
+   "ts": "2026-12-30T10:59:18Z"
   }
  ],
  "positions": [],
@@ -765,9 +807,11 @@
   "BTC-USD": "2026-11-12T01:13:55Z",
   "^GSPC": "2026-11-16T16:34:10Z",
   "INFY.NS": "2026-12-16T18:29:47Z",
-  "NIFTYBEES.NS": "2026-12-29T08:40:00Z"
+  "NIFTYBEES.NS": "2026-12-29T08:40:00Z",
+  "ITC.NS": "2026-12-30T10:59:16Z",
+  "HDFCBANK.NS": "2026-12-30T10:59:18Z"
  },
  "tg_offset": 976962623,
  "exits": [],
- "seq": 36
+ "seq": 38
 }

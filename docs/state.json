@@ -1,5 +1,5 @@
 {
- "heartbeat": "2027-01-01T16:58:27Z",
+ "heartbeat": "2027-01-01T22:31:39Z",
  "portfolio": [
   {
    "id": "india_long_term",
@@ -75,34 +75,34 @@
   "india_equity": {
    "label": "India equity + ETFs",
    "stage": 1,
-   "last_run": "2027-01-01T16:58:23Z",
+   "last_run": "2027-01-01T22:31:36Z",
    "status": "running",
    "ok": 7,
    "failed": [],
-   "last_ok": "2027-01-01T16:58:25Z"
+   "last_ok": "2027-01-01T22:31:38Z"
   },
   "crypto": {
    "label": "Crypto",
    "stage": 2,
-   "last_run": "2027-01-01T16:58:25Z",
+   "last_run": "2027-01-01T22:31:38Z",
    "status": "running",
    "ok": 2,
    "failed": [],
-   "last_ok": "2027-01-01T16:58:25Z"
+   "last_ok": "2027-01-01T22:31:38Z"
   },
   "global_commodities": {
    "label": "Commodities + global indices",
    "stage": 3,
-   "last_run": "2027-01-01T16:58:25Z",
+   "last_run": "2027-01-01T22:31:38Z",
    "status": "running",
    "ok": 4,
    "failed": [],
-   "last_ok": "2027-01-01T16:58:27Z"
+   "last_ok": "2027-01-01T22:31:39Z"
   },
   "options_intraday": {
    "label": "Options / intraday",
    "stage": 4,
-   "last_run": "2027-01-01T16:58:27Z",
+   "last_run": "2027-01-01T22:31:39Z",
    "status": "not_connected",
    "ok": 0,
    "failed": []
@@ -112,72 +112,72 @@
   {
    "symbol": "ITC.NS",
    "universe": "india_equity",
-   "price": 297.25,
-   "rsi": 49.6,
+   "price": 296.3,
+   "rsi": 48.4,
    "trend_up": true,
-   "asof": "2027-01-01"
+   "asof": "2026-12-31"
   },
   {
    "symbol": "TMPV.NS",
    "universe": "india_equity",
-   "price": 247.75,
-   "rsi": 38.9,
+   "price": 246.4,
+   "rsi": 37.0,
    "trend_up": false,
-   "asof": "2027-01-01"
+   "asof": "2026-12-31"
   },
   {
    "symbol": "RELIANCE.NS",
    "universe": "india_equity",
-   "price": 1230.7,
-   "rsi": 34.2,
+   "price": 1231.0,
+   "rsi": 34.3,
    "trend_up": false,
-   "asof": "2027-01-01"
+   "asof": "2026-12-31"
   },
   {
    "symbol": "HDFCBANK.NS",
    "universe": "india_equity",
-   "price": 842.5,
-   "rsi": 47.6,
+   "price": 847.9,
+   "rsi": 50.0,
    "trend_up": true,
-   "asof": "2027-01-01"
+   "asof": "2026-12-31"
   },
   {
    "symbol": "INFY.NS",
    "universe": "india_equity",
-   "price": 1074.0,
-   "rsi": 37.4,
+   "price": 1086.4,
+   "rsi": 39.7,
    "trend_up": false,
-   "asof": "2027-01-01"
+   "asof": "2026-12-31"
   },
   {
    "symbol": "NIFTYBEES.NS",
    "universe": "india_equity",
-   "price": 289.26,
-   "rsi": 49.9,
+   "price": 288.06,
+   "rsi": 47.0,
    "trend_up": true,
-   "asof": "2027-01-01"
+   "asof": "2026-12-31"
   },
   {
    "symbol": "GOLDBEES.NS",
    "universe": "india_equity",
-   "price": 101.67,
-   "rsi": 39.7,
+   "price": 101.44,
+   "rsi": 38.7,
    "trend_up": false,
-   "asof": "2027-01-01"
+   "asof": "2026-12-31"
   },
   {
    "symbol": "BTC-USD",
    "universe": "crypto",
-   "price": 49042.95,
-   "rsi": 47.6,
+   "price": 47738.2,
+   "rsi": 44.0,
    "trend_up": false,
    "asof": "2027-01-01"
   },
   {
    "symbol": "ETH-USD",
    "universe": "crypto",
-   "price": 1613.31,
-   "rsi": 55.7,
+   "price": 1569.99,
+   "rsi": 51.0,
    "trend_up": false,
    "asof": "2027-01-01"
   },
@@ -208,10 +208,10 @@
   {
    "symbol": "^NSEI",
    "universe": "global_commodities",
-   "price": 25275.5,
-   "rsi": 47.2,
+   "price": 25309.9,
+   "rsi": 48.0,
    "trend_up": true,
-   "asof": "2027-01-01"
+   "asof": "2026-12-31"
   }
  ],
  "signals": [
